@@ -1,0 +1,55 @@
+name: Bug report
+description: "Something in Cutcast doesn't work the way it should"
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time. Even a short report helps, and nothing here is too small.
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened?"
+      description: "What did you do, what did you expect, and what happened instead?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      placeholder: |
+        1. Add two cameras and one mic
+        2. Click Sync
+        3. ...
+  - type: input
+    id: version
+    attributes:
+      label: "Cutcast version"
+      description: "The release you downloaded"
+      placeholder: "0.3.9"
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: "Which download?"
+      options:
+        - "Installer (Cutcast.Setup.x.y.z.exe)"
+        - "Portable (Cutcast.x.y.z.exe)"
+        - "Built from source"
+  - type: input
+    id: windows
+    attributes:
+      label: "Windows version"
+      description: "Press Win+R, type `winver`"
+      placeholder: "Windows 11 24H2 (build 26100)"
+  - type: textarea
+    id: media
+    attributes:
+      label: "Your footage"
+      description: "How many cameras and mics, file formats, rough length, and the editor you export to."
+      placeholder: "3 cameras (MP4, 4K 30fps), 2 lav mics (WAV), 1 h 20 min, exporting to DaVinci Resolve"
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Anything else"
+      description: "Screenshots or a short screen recording are very welcome. If sync or cuts are wrong, the timestamps where it goes wrong help a lot."
